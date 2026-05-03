@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кавоманія | Лабораторна №6</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+    <header class="top-panel">
+        <div class="logo">☕</div>
+        <nav>
+            <a href="#" data-page="home">Головна</a>
+            <a href="#" data-page="catalog">Каталог</a>
+            <a href="#" data-page="cart">Кошик</a>
+            <a href="#" data-page="account">Особистий кабінет</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="screen active">
+            <div class="hero">
+                <div class="hero-img"></div>
+                <div class="hero-info">
+                    <h1>Кавоманія</h1>
+                    <button id="orderBtn">Замовити зараз</button>
+                </div>
+            </div>
+            <footer>
+                <span>kavomania@gmail.com</span>
+                <span>+38 (063) 657-63-77</span>
+                <span>м. Київ, вул. Ігоря Шамо, 10</span>
+            </footer>
+        </section>
+
+        <section id="catalog" class="screen">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Пошук за назвою">
+                <button id="searchBtn">🔍</button>
+            </div>
+
+            <h2>Каталог товарів</h2>
+
+            <div class="products" id="products"></div>
+        </section>
+
+        <section id="cart" class="screen">
+            <h2>Мій кошик</h2>
+
+            <div class="cart-layout">
+                <div>
+                    <p id="cartText">Ваш кошик поки порожній</p>
+                    <div id="cartItems"></div>
+                    <button class="back-btn" data-page="catalog">Назад до каталогу</button>
+                </div>
+
+                <div class="offer">
+                    <h3>Вигідна пропозиція:</h3>
+                    <div class="offer-img"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="account" class="screen">
+            <h2>Особистий кабінет</h2>
+
+            <form class="login-form" id="loginForm">
+                <label>Логін</label>
+                <input type="text" id="login">
+
+                <label>Пароль</label>
+                <input type="password" id="password">
+
+                <div class="form-buttons">
+                    <button type="submit">Увійти</button>
+                    <button type="button" id="registerBtn">Зареєструватись</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
